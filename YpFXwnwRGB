@@ -1,0 +1,25 @@
+```python
+import random
+
+students = ["Alice", "Bob", "Charlie", "David", "Eve"]
+present = random.choice(students)
+
+print("Today's presenter is:", present)
+
+grades = [random.randint(1, 10) for _ in range(5)]
+average_grade = sum(grades) / len(grades)
+
+print("Grades of students:", grades)
+print("Average grade:", average_grade)
+
+if present == "Alice":
+    print("Alice will present on Monday.")
+elif present == "Bob":
+    print("Bob will present on Tuesday.")
+elif present == "Charlie":
+    print("Charlie will present on Wednesday.")
+elif present == "David":
+    print("David will present on Thursday.")
+else:
+    print("Eve will present on Friday.")
+```
